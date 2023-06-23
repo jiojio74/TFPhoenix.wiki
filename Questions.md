@@ -1,4 +1,3 @@
-1. Frequency of backup?
-2. Security standards to consider?
-3. Credential management?
-4. Manage unwanted features?
+1. Security standards to consider?
+2. Credential management?
+3. Manage unwanted features?
