@@ -12,7 +12,7 @@
 12. Create a first functional test. Document how to run it. (ongoing)
   * Set enviroment variables in module, instance, cloud_config.yaml (done)
   * test installing npm in instance manually (done)
-  * automate installing npm (done)
+  * automate installing npm/nodejs (done)
   * clean and comment code
   * first commit
   * create documentDB cluster
