@@ -11,8 +11,10 @@
 10. Decide whether to use prebuilt images or create instances on-the-fly by downloading the code. Document the choise. (no time to study how to prebuild image)
 12. Create a first functional test. Document how to run it. (ongoing)
   * Set enviroment variables in module, instance, cloud_config.yaml (done)
-  * test installing npm in instance manually
-  * automate installing npm 
+  * test installing npm in instance manually (done)
+  * automate installing npm (done)
+  * clean and comment code
+  * first commit
   * create documentDB cluster
   * test installing app manually
   * automate installing app
