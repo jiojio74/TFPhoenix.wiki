@@ -11,4 +11,7 @@ While searching for study material, I liked the infrastructure presented in the 
 
 I refactored the directory tree to favor a CI/CD logic by creating the modules, dev, staging, and production folders, in order to separate the environments. I chose not to use the solution based on Terraform workspaces to avoid introducing conditional behaviors in the modules.
 
+I experimented with installing the app using cloud-init and modifying the file modules/instance/cloud_config.yaml to set global environment variables, clone the project, and install dependencies. Once I became familiar with cloud-init, I proceeded to modify the database module to use DocumentDB and conducted connectivity tests. I cleaned up the code from tutorial database references, wrote and tested a script to launch the app, and added the part to download the certificate for the DB connection.
+
+
 [ToDo](https://github.com/jiojio74/TFPhoenix/wiki/ToDo)
