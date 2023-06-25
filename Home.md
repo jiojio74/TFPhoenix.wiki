@@ -9,6 +9,6 @@ Therefore, I conducted research on how others had approached the problem, and I 
 
 While searching for study material, I liked the infrastructure presented in the guide ["Terraform AWS Infrastructure Step-by-Step Guide"](https://awstip.com/terraform-aws-infrastructe-step-by-step-guide-1-5-overview-7c01e9fd4b14) because it was modular, clear, well-structured, and adaptable in a CI/CD context. I reproduced it, performed some tests, and used it as a foundation for my solution.
 
-I refactored the directory tree to favor a CI/CD logic by creating the modules, dev, staging, and production folders, in order to separate the environments. I chose not to use the solution based on Terraform workspaces to avoid introducing conditional behaviors in the modules, which I am not very confident with.
+I refactored the directory tree to favor a CI/CD logic by creating the modules, dev, staging, and production folders, in order to separate the environments. I chose not to use the solution based on Terraform workspaces to avoid introducing conditional behaviors in the modules.
 
 [ToDo](https://github.com/jiojio74/TFPhoenix/wiki/ToDo)
