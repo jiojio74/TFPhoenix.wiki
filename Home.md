@@ -15,4 +15,6 @@ I experimented with installing the app using cloud-init and modifying the file m
 
 I tested the implementation of launching the app as a service and the automatic restart upon a crash, and then I implemented it in cloud-init.
 
+I had difficulty implementing log backup and CPU usage monitoring, so I went back to studying the features provided by AWS.
+
 [ToDo](https://github.com/jiojio74/TFPhoenix/wiki/ToDo)
