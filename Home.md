@@ -9,9 +9,9 @@ Therefore, I conducted research on how others had approached the problem, and I 
 
 While searching for study material, I liked the infrastructure presented in the guide ["Terraform AWS Infrastructure Step-by-Step Guide"](https://awstip.com/terraform-aws-infrastructe-step-by-step-guide-1-5-overview-7c01e9fd4b14) because it was modular, clear, well-structured, and adaptable in a CI/CD context. I reproduced it, performed some tests, and used it as a foundation for my solution.
 
-I refactored the directory tree to favor a CI/CD logic by creating the modules, dev, staging, and production folders, in order to separate the environments. I chose not to use the solution based on Terraform workspaces to avoid introducing conditional behaviors in the modules.
+I refactored the directory tree to favor a CI/CD logic by creating the modules, dev, staging, and production folders, in order to separate the environments. I chose not to use the solution based on Terraform workspaces to avoid introducing too much conditional behaviors in the modules.
 
-I experimented with installing the app using cloud-init and modifying the file modules/instance/cloud_config.yaml to set global environment variables, clone the project, and install dependencies. Once I became familiar with cloud-init, I proceeded to modify the database module to use DocumentDB, conducted connectivity tests and implementing backup and retention. I cleaned up the code from tutorial database references, wrote and tested a script to launch the app, and added the part to download the certificate for the DB connection.
+I experimented with installing the app using cloud-init and modifying the file modules/instance/cloud_config.yaml to set global environment variables, clone the project, and install dependencies. Once I became familiar with cloud-init, I proceeded to modify the database module to use DocumentDB, conducted connectivity tests and implementing backup and retention. I cleaned up the code from tutorial database references, wrote and tested a script to launch the app and added the part to download the certificate for the DB connection.
 
 I tested the implementation of launching the app as a service and the automatic restart upon a crash, and then I implemented it in cloud-init.
 
