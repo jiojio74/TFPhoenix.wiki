@@ -16,15 +16,13 @@
   * clean and comment code (done)
   * first commit (done)
   * create documentDB cluster (done)
+  * documentDB backup implementation (done)
   * test installing app manually (done)
   * automate installing app (done)
-  * test recover from crash (linux service solution?)
-  * automate recover from crash
-  * implement logrotate
-13. Create automation for recover from crash. Test inside the instance or use external tools? Document it
-14. Choose how to perform backups and implement it. Document it (use documentDB builtin function)
-15. Implements a CI/CD pipeline. Github actions? Other? Document it
-16. Studing how to manage scaling and implemt it. Document it
-17. Studing how to save log
-17. Test entire project starting from scratch following the documentation
-18. Write project presentation.
+  * test recover from crash (done)
+  * automate recover from crash (done)
+  * implement log backup (aws cloudwatch agent?) 
+13. Studing how to manage scaling and implemt it. Document it
+14. Implements a CI/CD pipeline. Github actions? Other? Document it
+15. Test entire project starting from scratch following the documentation
+16. Write project presentation.
