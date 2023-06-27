@@ -17,4 +17,8 @@ I tested the implementation of launching the app as a service and the automatic 
 
 I had difficulty implementing log backup and CPU usage monitoring, so I went back to studying the features provided by AWS.
 
+I have implemented the collection of instance logs by installing and configuring the CloudWatch agent manually and then automatically, setting up the corresponding role for the instances, and testing everything.
+
+Time to clean, comment code and document it before proceeding with CI/CD pipeline
+
 [ToDo](https://github.com/jiojio74/TFPhoenix/wiki/ToDo)
