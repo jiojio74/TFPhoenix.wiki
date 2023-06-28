@@ -21,8 +21,8 @@
   * automate installing app (done)
   * test recover from crash (done)
   * automate recover from crash (done)
-  * implement log backup (aws cloudwatch agent?) 
+  * implement log backup (done) 
 13. Studing how to manage scaling and implemt it. Document it
-14. Implements a CI/CD pipeline. Github actions? Other? Document it
-15. Test entire project starting from scratch following the documentation
-16. Write project presentation.
+14. Implements a CI/CD pipeline. (terraform folders)
+15. Test entire project starting from scratch following the documentation (done)
+16. Write project presentation. (ongoing)
