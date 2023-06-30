@@ -7,3 +7,4 @@ Possible improvements:
 * Generate a pre-configured EC2 instance image and launch it instead of regenerating it on the fly to speed up the upscaling process.
 * Use a specific tool for managing CI/CD automation.
 * Implemenet route53 integration
+* Make the Terraform user permissions more restrictive.
