@@ -21,4 +21,6 @@ I have implemented the collection of instance logs by installing and configuring
 
 Time to clean, comment code and document it before proceeding with CI/CD pipeline
 
-[ToDo](https://github.com/jiojio74/TFPhoenix/wiki/ToDo)
+I have implemented the pipeline using the dev/staging/production folder-based paradigm.
+
+I have implemented the autoscaling using cloudwatch alarm dealing with an "insufficient data" problem that do not trigger autoscaling.
