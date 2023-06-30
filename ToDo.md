@@ -22,7 +22,7 @@
   * test recover from crash (done)
   * automate recover from crash (done)
   * implement log backup (done) 
-13. Studing how to manage scaling and implemt it. Document it
+13. Studing how to manage scaling and implemt it. Document it (done)
 14. Implements a CI/CD pipeline. (terraform folders)
 15. Test entire project starting from scratch following the documentation (done)
-16. Write project presentation. (ongoing)
+16. Write project presentation. (done)
